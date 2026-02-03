@@ -1,0 +1,41 @@
+.product-list-container {
+  padding: 20px;
+}
+
+mat-card-title {
+  color: aliceblue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+.mat-elevation-z8 {
+  width: 100%;
+}
+
+.error-snackbar {
+  background-color: #f44336; // Rojo Material
+  color: white;
+}
+
+.authors-info {
+  margin-top: 20px;
+  padding: 20px;
+  text-align: center;
+
+  h2 {
+    color: aliceblue;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  
+  h3 {
+    color: aliceblue;
+    margin: 5px 0;
+    font-size: 16px;
+    font-weight: lighter;
+  }
+}
